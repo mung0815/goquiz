@@ -525,8 +525,10 @@ button { font-family: inherit; }
     inset 0 0 0 1px var(--rule-soft);
   padding: 28px 22px 22px;
   margin-bottom: 20px;
-  overflow: hidden;
   min-height: 340px;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: isolate;
 }
 .quiz-page::before {
   /* red margin */
@@ -550,15 +552,20 @@ button { font-family: inherit; }
   position: relative;
   padding-left: 24px;
   padding-right: 6px;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: plaintext;
 }
 
 .q-number {
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 14px;
   line-height: 1.2;
   min-height: 32px;
+  min-width: 0;
 }
 .q-number span:first-child {
   font-family: var(--font-hand);
@@ -657,9 +664,15 @@ button { font-family: inherit; }
   line-height: 1.65;
   color: var(--ink);
   margin-bottom: 20px;
-  word-break: keep-all;
+  word-break: break-word;
   overflow-wrap: anywhere;
-  padding-left: 2px;
+  direction: ltr;
+  text-align: left;
+  unicode-bidi: plaintext;
+}
+.q-line {
+  direction: ltr;
+  unicode-bidi: plaintext;
 }
 
 .choices {
