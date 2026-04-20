@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>수능 가즈아!! — 수능 퀴즈</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nanum+Pen+Script&family=Gaegu:wght@400;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script src="quiz-bank.js"></script>
+
+  <!-- 국어 -->
+  <script src="bank/korean-common.js"></script>
+  <script src="bank/korean-speech.js"></script>
+  <script src="bank/korean-language.js"></script>
+
+  <!-- 수학 -->
+  <script src="bank/math-common.js"></script>
+  <script src="bank/math-stats.js"></script>
+  <script src="bank/math-calc.js"></script>
+  <script src="bank/math-geometry.js"></script>
+
+  <!-- 영어 / 한국사 -->
+  <script src="bank/english-common.js"></script>
+  <script src="bank/history-common.js"></script>
+
+  <!-- 사회탐구 -->
+  <script src="bank/social-life-ethics.js"></script>
+  <script src="bank/social-ethics-thought.js"></script>
+  <script src="bank/social-geo-korea.js"></script>
+  <script src="bank/social-geo-world.js"></script>
+  <script src="bank/social-history-eastasia.js"></script>
+  <script src="bank/social-history-world.js"></script>
+  <script src="bank/social-economy.js"></script>
+  <script src="bank/social-politics-law.js"></script>
+  <script src="bank/social-society-culture.js"></script>
+
+  <!-- 과학탐구 -->
+  <script src="bank/science-physics-1.js"></script>
+  <script src="bank/science-chem-1.js"></script>
+  <script src="bank/science-bio-1.js"></script>
+  <script src="bank/science-earth-1.js"></script>
+  <script src="bank/science-physics-2.js"></script>
+  <script src="bank/science-chem-2.js"></script>
+  <script src="bank/science-bio-2.js"></script>
+  <script src="bank/science-earth-2.js"></script>
+
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
