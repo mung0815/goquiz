@@ -548,7 +548,8 @@ button { font-family: inherit; }
 }
 .question-body {
   position: relative;
-  padding-left: 18px;
+  padding-left: 24px;
+  padding-right: 6px;
 }
 
 .q-number {
@@ -598,6 +599,8 @@ button { font-family: inherit; }
   line-height: 1.8;
   color: var(--ink);
   white-space: pre-wrap;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 .passage-group-meta {
   margin-top: 8px;
@@ -655,6 +658,8 @@ button { font-family: inherit; }
   color: var(--ink);
   margin-bottom: 20px;
   word-break: keep-all;
+  overflow-wrap: anywhere;
+  padding-left: 2px;
 }
 
 .choices {
@@ -698,7 +703,12 @@ button { font-family: inherit; }
   flex-shrink: 0;
 }
 .choice.selected .choice-num { font-weight: 700; }
-.choice-text { flex: 1; }
+.choice-text {
+  flex: 1;
+  min-width: 0;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
 .choice-mark {
   color: var(--red-ink);
   font-weight: 700;
